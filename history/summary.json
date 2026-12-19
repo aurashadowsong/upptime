@@ -4,12 +4,12 @@
     "url": "https://night.star.ddns-ip.net",
     "icon": "https://icons.duckduckgo.com/ip3/night.star.ddns-ip.net.ico",
     "slug": "nightstar",
-    "status": "up",
-    "uptime": "15.29%",
-    "uptimeDay": "22.90%",
-    "uptimeWeek": "48.70%",
-    "uptimeMonth": "39.32%",
-    "uptimeYear": "24.78%",
+    "status": "down",
+    "uptime": "15.31%",
+    "uptimeDay": "37.34%",
+    "uptimeWeek": "48.68%",
+    "uptimeMonth": "39.80%",
+    "uptimeYear": "24.82%",
     "time": 617,
     "timeDay": 614,
     "timeWeek": 756,
@@ -312,7 +312,7 @@
       "2026-12-15": 671,
       "2026-12-17": 1050,
       "2026-12-18": 1131,
-      "2026-12-19": 124
+      "2026-12-19": 125
     }
   },
   {
@@ -321,7 +321,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/shadowsong.serv00.net.ico",
     "slug": "shadowsong",
     "status": "down",
-    "uptime": "10.47%",
+    "uptime": "10.46%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -332,7 +332,7 @@
     "timeMonth": 599,
     "timeYear": 711,
     "dailyMinutesDown": {
-      "2026-12-19": 256,
+      "2026-12-19": 465,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
@@ -716,7 +716,7 @@
     "timeMonth": 574,
     "timeYear": 651,
     "dailyMinutesDown": {
-      "2026-12-19": 256,
+      "2026-12-19": 466,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
@@ -1100,7 +1100,7 @@
     "timeMonth": 553,
     "timeYear": 646,
     "dailyMinutesDown": {
-      "2026-12-19": 256,
+      "2026-12-19": 466,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
@@ -1484,7 +1484,7 @@
     "timeMonth": 571,
     "timeYear": 640,
     "dailyMinutesDown": {
-      "2026-12-19": 256,
+      "2026-12-19": 466,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
@@ -1868,7 +1868,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-19": 256,
+      "2026-12-19": 466,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,

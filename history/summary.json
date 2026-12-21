@@ -4,17 +4,17 @@
     "url": "https://night.star.ddns-ip.net",
     "icon": "https://icons.duckduckgo.com/ip3/night.star.ddns-ip.net.ico",
     "slug": "nightstar",
-    "status": "down",
+    "status": "up",
     "uptime": "15.38%",
-    "uptimeDay": "30.54%",
-    "uptimeWeek": "42.41%",
-    "uptimeMonth": "40.12%",
+    "uptimeDay": "30.64%",
+    "uptimeWeek": "42.42%",
+    "uptimeMonth": "40.13%",
     "uptimeYear": "25.01%",
-    "time": 621,
-    "timeDay": 721,
-    "timeWeek": 726,
-    "timeMonth": 806,
-    "timeYear": 594,
+    "time": 622,
+    "timeDay": 794,
+    "timeWeek": 744,
+    "timeMonth": 810,
+    "timeYear": 595,
     "dailyMinutesDown": {
       "2026-08-13": 465,
       "2026-08-12": 1440,
@@ -312,7 +312,7 @@
       "2026-12-18": 1131,
       "2026-12-19": 641,
       "2026-12-20": 989,
-      "2026-12-21": 187
+      "2026-12-21": 273
     }
   },
   {
@@ -321,7 +321,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/shadowsong.serv00.net.ico",
     "slug": "shadowsong",
     "status": "down",
-    "uptime": "10.44%",
+    "uptime": "10.43%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -332,7 +332,7 @@
     "timeMonth": 598,
     "timeYear": 709,
     "dailyMinutesDown": {
-      "2026-12-21": 268,
+      "2026-12-21": 356,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
@@ -716,7 +716,7 @@
     "timeMonth": 581,
     "timeYear": 650,
     "dailyMinutesDown": {
-      "2026-12-21": 268,
+      "2026-12-21": 356,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
@@ -1100,7 +1100,7 @@
     "timeMonth": 555,
     "timeYear": 644,
     "dailyMinutesDown": {
-      "2026-12-21": 268,
+      "2026-12-21": 356,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
@@ -1484,7 +1484,7 @@
     "timeMonth": 570,
     "timeYear": 638,
     "dailyMinutesDown": {
-      "2026-12-21": 268,
+      "2026-12-21": 356,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
@@ -1868,7 +1868,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-21": 268,
+      "2026-12-21": 356,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,

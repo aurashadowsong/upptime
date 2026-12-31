@@ -4,14 +4,14 @@
     "url": "https://night.star.ddns-ip.net",
     "icon": "https://icons.duckduckgo.com/ip3/night.star.ddns-ip.net.ico",
     "slug": "nightstar",
-    "status": "up",
-    "uptime": "15.96%",
-    "uptimeDay": "23.07%",
-    "uptimeWeek": "49.01%",
-    "uptimeMonth": "42.50%",
-    "uptimeYear": "26.44%",
+    "status": "down",
+    "uptime": "16.00%",
+    "uptimeDay": "50.59%",
+    "uptimeWeek": "49.00%",
+    "uptimeMonth": "43.52%",
+    "uptimeYear": "26.53%",
     "time": 626,
-    "timeDay": 1224,
+    "timeDay": 1086,
     "timeWeek": 1018,
     "timeMonth": 882,
     "timeYear": 613,
@@ -311,7 +311,7 @@
       "2026-12-26": 1256,
       "2026-12-29": 1041,
       "2026-12-30": 675,
-      "2026-12-31": 637
+      "2026-12-31": 638
     }
   },
   {
@@ -331,7 +331,7 @@
     "timeMonth": 618,
     "timeYear": 705,
     "dailyMinutesDown": {
-      "2026-12-31": 638,
+      "2026-12-31": 1087,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -715,7 +715,7 @@
     "timeMonth": 583,
     "timeYear": 647,
     "dailyMinutesDown": {
-      "2026-12-31": 638,
+      "2026-12-31": 1087,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -1099,7 +1099,7 @@
     "timeMonth": 566,
     "timeYear": 639,
     "dailyMinutesDown": {
-      "2026-12-31": 638,
+      "2026-12-31": 1087,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -1483,7 +1483,7 @@
     "timeMonth": 587,
     "timeYear": 636,
     "dailyMinutesDown": {
-      "2026-12-31": 639,
+      "2026-12-31": 1087,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -1856,7 +1856,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/alien.birdriver.org.ico",
     "slug": "grafana",
     "status": "down",
-    "uptime": "32.45%",
+    "uptime": "32.44%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -1867,7 +1867,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 639,
+      "2026-12-31": 1087,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
